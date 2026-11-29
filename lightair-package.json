@@ -1,0 +1,57 @@
+{
+ "id": "io.github.lightair-project.sugar-cloud",
+ "name": "Sugar Cloud",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A pastel set for VTubers and PNGTubers: cloud alerts with a heart pop for redeems, bubbly chat name tags, recent events, an avatar frame with a name plate, a mood card you pick by button, heart rate, a goal, a countdown, a ticker and socials.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/avatar"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/mood"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/heart-rate"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "name": {
+  "type": "text",
+  "label": "Name",
+  "value": "Mochi",
+  "group": "Avatar frame"
+ },
+ "lore": {
+  "type": "text",
+  "label": "Lore line",
+  "value": "cloud gardener",
+  "group": "Avatar frame"
+ },
+ "shape": {
+  "type": "dropdown",
+  "label": "Frame shape",
+  "value": "circle",
+  "options": {
+   "circle": "Circle",
+   "arch": "Arch",
+   "square": "Soft square",
+   "blob": "Blob"
+  },
+  "group": "Avatar frame"
+ },
+ "sparkle": {
+  "type": "slider",
+  "label": "Sparkles",
+  "value": 4,
+  "min": 0,
+  "max": 6,
+  "step": 1,
+  "group": "Avatar frame"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "lilac",
+  "options": {
+   "lilac": "Lilac",
+   "mint": "Mint",
+   "peach": "Peach",
+   "sky": "Sky"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (overrides the palette)",
+  "value": "#B9A4F2",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 100,
+  "max": 150,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

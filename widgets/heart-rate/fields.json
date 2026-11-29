@@ -1,0 +1,56 @@
+{
+ "unit": {
+  "type": "text",
+  "label": "Unit",
+  "value": "BPM",
+  "group": "Heart rate"
+ },
+ "beat": {
+  "type": "checkbox",
+  "label": "Heart beats at your rate",
+  "value": true,
+  "group": "Heart rate"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "lilac",
+  "options": {
+   "lilac": "Lilac",
+   "mint": "Mint",
+   "peach": "Peach",
+   "sky": "Sky"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (overrides the palette)",
+  "value": "#B9A4F2",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 100,
+  "max": 150,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

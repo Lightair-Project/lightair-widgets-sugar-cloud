@@ -1,0 +1,114 @@
+{
+ "happy": {
+  "type": "button",
+  "label": "Happy",
+  "group": "Pick a mood"
+ },
+ "hype": {
+  "type": "button",
+  "label": "Hyped",
+  "group": "Pick a mood"
+ },
+ "sleepy": {
+  "type": "button",
+  "label": "Sleepy",
+  "group": "Pick a mood"
+ },
+ "shy": {
+  "type": "button",
+  "label": "Shy",
+  "group": "Pick a mood"
+ },
+ "grumpy": {
+  "type": "button",
+  "label": "Grumpy",
+  "group": "Pick a mood"
+ },
+ "tag": {
+  "type": "text",
+  "label": "Label",
+  "value": "Mood",
+  "group": "Words"
+ },
+ "happyText": {
+  "type": "text",
+  "label": "Happy says",
+  "value": "Happy and warm",
+  "group": "Words"
+ },
+ "hypeText": {
+  "type": "text",
+  "label": "Hyped says",
+  "value": "Hyped, hold on!",
+  "group": "Words"
+ },
+ "sleepyText": {
+  "type": "text",
+  "label": "Sleepy says",
+  "value": "Sleepy but snacking",
+  "group": "Words"
+ },
+ "shyText": {
+  "type": "text",
+  "label": "Shy says",
+  "value": "A little shy today",
+  "group": "Words"
+ },
+ "grumpyText": {
+  "type": "text",
+  "label": "Grumpy says",
+  "value": "Grumpy, but cute",
+  "group": "Words"
+ },
+ "sparkle": {
+  "type": "slider",
+  "label": "Sparkles",
+  "value": 2,
+  "min": 0,
+  "max": 4,
+  "step": 1,
+  "group": "Words"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "lilac",
+  "options": {
+   "lilac": "Lilac",
+   "mint": "Mint",
+   "peach": "Peach",
+   "sky": "Sky"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (overrides the palette)",
+  "value": "#B9A4F2",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 100,
+  "max": 150,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
